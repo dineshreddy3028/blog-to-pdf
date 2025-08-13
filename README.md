@@ -67,9 +67,9 @@ Node.js
 Puppeteer
 
 🙋‍♂️ Author
-B Dinesh - CSE (AI)
+K Dinesh Reddy - CSE (AI)
 Annamacharya Institute of Technology and Sciences, Rajampet
-📧 Email: bojadinesh2003@gmail.com
+📧 Email: dineshreddy939037@gmail.com
 
 
 📃 License
